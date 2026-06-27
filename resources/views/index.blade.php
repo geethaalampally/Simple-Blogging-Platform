@@ -59,6 +59,7 @@
             </div>
             <div class="carousel-inner">
                 <div class="carousel-item active">
+<<<<<<< HEAD
                     <img src="https://dummyimage.com/600x400/000/fff" class="d-block w-100" alt="Carousel 1" style="max-height: 100vh;">
                 </div>
                 <div class="carousel-item">
@@ -66,6 +67,15 @@
                 </div>
                 <div class="carousel-item">
                     <img src="https://dummyimage.com/600x400/000/fff" class="d-block w-100" alt="Carousel 3" style="max-height: 100vh;">
+=======
+                    <img src="{{ asset('assets/images/home1.jpg') }}" class="d-block w-100" alt="Carousel 1" style="max-height: 100vh;">
+                </div>
+                <div class="carousel-item">
+                    <img src="{{ asset('assets/images/home2.jpeg') }}" class="d-block w-100" alt="Carousel 2" style="max-height: 100vh;">
+                </div>
+                <div class="carousel-item">
+                    <img src="{{ asset('assets/images/hotel2.jpeg') }}" class="d-block w-100" alt="Carousel 3" style="max-height: 100vh;">
+>>>>>>> 8f3e2faccb77da979e197e47926b1fe3db0babd3
                 </div>
             </div>
             <button class="carousel-control-prev" type="button" data-bs-target="#carousel" data-bs-slide="prev">
@@ -82,16 +92,34 @@
             <div class="row">
                 <div class="col-md-5">
                     <div class="container">
+<<<<<<< HEAD
                         <img src="https://dummyimage.com/600x400/000/fff" class="d-block w-100" alt="About us">
+=======
+                        <img src="{{ asset('assets/images/hotel4.jpg') }}" class="d-block w-100" alt="About us">
+>>>>>>> 8f3e2faccb77da979e197e47926b1fe3db0babd3
                     </div>
                 </div>
                 <div class="col-md-7">
                     <p class="text-black-50">
+<<<<<<< HEAD
                         Lorem ipsum dolor sit amet consectetur adipisicing elit. Eaque modi ratione iure magnam reprehenderit quidem eum non vel voluptatibus dolorum quasi aut nobis quo placeat incidunt consequatur doloremque, aliquid at?
                     </p>
                     <p>
                         Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus veritatis voluptatibus sint excepturi qui veniam possimus minus, vitae, porro aliquam voluptas voluptates, harum reiciendis molestias dolore quasi beatae unde quae? Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla voluptas fuga animi, aperiam iure sed cum dicta reprehenderit maiores porro adipisci reiciendis dolores fugit nostrum quidem dolorem vel. Similique, veritatis! Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae tempore eaque voluptatem eveniet repudiandae doloremque debitis asperiores id maxime rerum cupiditate quibusdam, commodi, maiores facere quo amet ut ea mollitia. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dolores suscipit eligendi, aspernatur numquam tenetur enim inventore reprehenderit voluptas placeat hic magnam accusantium. Atque iure a in eveniet quas cupiditate excepturi?
                     </p>
+=======
+                        Welcome to our Resort Booking Management System, a modern solution designed to simplify and enhance the way resorts manage reservations.
+Our system enables customers to explore resort facilities and book accommodations seamlessly, while helping resort staff efficiently track, manage, and update booking requests.</p>
+                    <p>
+                        For hotel staff, our system provides powerful tools to handle booking requests, update availability, and track the status of each reservation in real time.
+                         This reduces manual effort, minimizes errors, and ensures a smoother experience for both customers and administrators.
+                    </p>
+                                        <p>
+                                            <p>
+                        For hotel staff, our system provides powerful tools to handle booking requests, update availability, and track the status of each reservation in real time.
+                         This reduces manual effort, minimizes errors, and ensures a smoother experience for both customers and administrators.
+                    </p></p>
+>>>>>>> 8f3e2faccb77da979e197e47926b1fe3db0babd3
                 </div>
             </div>
             <div class="row">
@@ -122,10 +150,17 @@
                 <div class="row">
                     <div class="col-md-4 d-flex align-items-center justify-content-center">
                         <div class="card" style="width: 300px;">
+<<<<<<< HEAD
                             <img class="card-img-top" src="https://dummyimage.com/300x300/000/fff&text=Sample+Image">
                             <div class="card-body text-center">
                                 <h4 class="card-title">Team Member 1</h4>
                                 <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. </p>
+=======
+                            <img class="card-img-top" src="{{ asset('assets/images/home6.jpg') }}">
+                            <div class="card-body text-center">
+                                <h4 class="card-title">Annapuri Omkaarini</h4>
+                                <p class="card-text">Backend Developer – Handles Laravel framework, database management, and booking logic. </p>
+>>>>>>> 8f3e2faccb77da979e197e47926b1fe3db0babd3
                                 <i class="bi bi-facebook icon-sm m-2"></i>
                                 <i class="bi bi-instagram icon-sm m-2"></i>
                                 <i class="bi bi-linkedin icon-sm m-2"></i>
@@ -134,10 +169,17 @@
                     </div>
                     <div class="col-md-4 d-flex align-items-center justify-content-center">
                         <div class="card" style="width: 300px;">
+<<<<<<< HEAD
                             <img class="card-img-top" src="https://dummyimage.com/300x300/000/fff&text=Sample+Image">
                             <div class="card-body text-center">
                                 <h4 class="card-title">Team Member 1</h4>
                                 <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. </p>
+=======
+                            <img class="card-img-top" src="{{ asset('assets/images/home6.jpg') }}">
+                            <div class="card-body text-center">
+                                <h4 class="card-title">Annapuri Omkaarini</h4>
+                                <p class="card-text">Frontend Developer – Designs responsive UI, integrates booking forms, and improves user experience </p>
+>>>>>>> 8f3e2faccb77da979e197e47926b1fe3db0babd3
                                 <i class="bi bi-facebook icon-sm m-2"></i>
                                 <i class="bi bi-instagram icon-sm m-2"></i>
                                 <i class="bi bi-linkedin icon-sm m-2"></i>
@@ -146,10 +188,17 @@
                     </div>
                     <div class="col-md-4 d-flex align-items-center justify-content-center">
                         <div class="card" style="width: 300px;">
+<<<<<<< HEAD
                             <img class="card-img-top" src="https://dummyimage.com/300x300/000/fff&text=Sample+Image">
                             <div class="card-body text-center">
                                 <h4 class="card-title">Team Member 1</h4>
                                 <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. </p>
+=======
+                            <img class="card-img-top" src="{{ asset('assets/images/home6.jpg') }}">
+                            <div class="card-body text-center">
+                                <h4 class="card-title">Annapuri Omkaarini</h4>
+                                <p class="card-text">Tester & Documentation – Tested booking flow and prepared project documentation. </p>
+>>>>>>> 8f3e2faccb77da979e197e47926b1fe3db0babd3
                                 <i class="bi bi-facebook icon-sm m-2"></i>
                                 <i class="bi bi-instagram icon-sm m-2"></i>
                                 <i class="bi bi-linkedin icon-sm m-2"></i>
@@ -166,11 +215,19 @@
                     <div class="container p-3">
                         <p class="text-muted text-center fs-3">Here's our Contact Info</p>
                         <div class="text-black-s text-center fs-4">Our Email</div>
+<<<<<<< HEAD
                         <div class="text-black-50 text-center fs-5">support@example.com</div>
                         <div class="text-black-s text-center fs-4">Our Phone No.</div>
                         <div class="text-black-50 text-center fs-5">+91 85658 98563</div>
                         <div class="text-black-s text-center fs-4">Our Address</div>
                         <div class="text-black-50 text-center fs-5">HSR Layout, Bangalore <br> Karnatake 560 XXX</div>
+=======
+                        <div class="text-black-50 text-center fs-5">annapuriomkaarini123@.com</div>
+                        <div class="text-black-s text-center fs-4">Our Phone No.</div>
+                        <div class="text-black-50 text-center fs-5">+91 80742 53856</div>
+                        <div class="text-black-s text-center fs-4">Our Address</div>
+                        <div class="text-black-50 text-center fs-5">Gandipet ,Hyderabad, Telangana <br> Poulomi XXX</div>
+>>>>>>> 8f3e2faccb77da979e197e47926b1fe3db0babd3
                     </div>
                 </div>
                 <div class="col-md-6">
@@ -213,9 +270,22 @@
             <div class="row">
                 <div class="col-md-6">
                     <div class="container m-5">
+<<<<<<< HEAD
                         <img src="assets/logo.png" height="30px" class="bg-white">
                         <div>
                             <p class="text-white">Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati nulla maxime, at culpa ipsa aliquam exercitationem deserunt odit incidunt a neque voluptas suscipit maiores quae dolor dolore tenetur corrupti dolorem!</p>
+=======
+                        <img src="{{ asset('assets/images/hotel3.jpeg') }}"height="30px" class="bg-white">
+                        <div>
+                            <p class="text-white">
+    Our Hotel Booking Management System is designed to make the process of reserving rooms simple, fast, and reliable. 
+    From checking room availability to confirming bookings, the system streamlines every step. 
+    It helps customers book their stays with ease while allowing hotel staff to manage requests, track reservations, 
+    and update booking status efficiently. With a user-friendly interface and secure backend, it ensures a smooth 
+    experience for both guests and administrators.
+</p>
+
+>>>>>>> 8f3e2faccb77da979e197e47926b1fe3db0babd3
                         </div>
                     </div>
                 </div>
@@ -231,7 +301,11 @@
             </div>
             <div class="row">
                 <div class="text-white text-center">
+<<<<<<< HEAD
                     <p>All rights reserved &copy 2022, <a href="1stop.ai">1Stop.ai</a></p>
+=======
+                    <p>All rights reserved &copy 2025, <a href="xxxx">xxxx</a></p>
+>>>>>>> 8f3e2faccb77da979e197e47926b1fe3db0babd3
                 </div>
             </div>
         </div>
